@@ -4,7 +4,7 @@ import {
   LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer,
 } from 'recharts';
 import { SimulationEngine } from './simulationEngine';
-import { CompareStats, SweepResult, SweepStatus, SweepPoint } from './types';
+import { CompareStats, SweepResult, SweepStatus, SweepPoint, UserConfig, Mode } from './types';
 
 type RunResult = {
   inflowRate: number;
