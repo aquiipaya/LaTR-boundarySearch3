@@ -9,7 +9,7 @@ export interface UserConfig {
   diffusionSpeed: number;
   diffusionCap: number;
   initialAgents: number;
-  initialSpread: number;
+  initialSpread: number; 
   seed: number;
 }
 
